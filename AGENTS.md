@@ -19,6 +19,22 @@ when you read or change anything here.
   Batch your questions rather than asking one at a time.
 - Use today's date from the environment; don't guess it.
 
+## Template or personal copy
+
+This system lives in a public template repo, and people keep their lists in
+private copies of it (see "Your own copy" in `README.md`). Check
+`git remote -v` before you change anything:
+
+- **There's a remote named `template`:** this is a personal copy. Edit the
+  lists freely. Don't change the files the template owns (see the "What
+  belongs where" table in `README.md`). If the user wants the system itself
+  changed, say it belongs in the template, and offer to make the edit in a
+  clone of the template.
+- **No `template` remote:** this is the template itself, or a plain folder.
+  If it's the template, don't put anyone's personal items in it. If the user
+  starts adding real items, point them to setting up a private copy first.
+- Never push personal items to a remote you haven't confirmed is private.
+
 ## Writing a good next action
 
 - Starts with a verb and is a physical, visible step.
