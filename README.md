@@ -101,7 +101,7 @@ improvements later.
 2. Clone the template and point it at your private repo:
 
    ```bash
-   git clone git@github.com:aaronnoyes/gtd.git gtd-personal
+   git clone git@github.com:aaronnoyes/gtd-template.git gtd-personal
    cd gtd-personal
    git remote rename origin template
    git remote add origin git@github.com:<you>/gtd-personal.git
