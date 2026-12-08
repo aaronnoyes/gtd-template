@@ -3,9 +3,7 @@
 A Getting Things Done setup made of plain markdown files. No app required.
 Open this folder in any text editor (or hand it to an AI assistant) and work.
 
-This repo is a **template**: the system with empty lists. Keep your own lists
-in a private copy that can still pull in improvements from here. See
-[Your own copy](#your-own-copy) below.
+The lists start empty. Copy the files and start using them.
 
 ## The files
 
@@ -87,72 +85,7 @@ explains these rules. Things you can ask:
 
 Everything still works by hand. The AI only edits the same files you would.
 
-## Your own copy
-
-This repo holds only the system. Your actual lists go in a **private copy**,
-one per place you use it (for example one at home, one at work). Each copy
-keeps this repo as a second remote named `template`, so you can pull in
-improvements later.
-
-### Set up a copy
-
-1. Create an **empty private repo** on GitHub (no README, no license),
-   for example `gtd-personal`.
-2. Clone the template and point it at your private repo:
-
-   ```bash
-   git clone git@github.com:aaronnoyes/gtd-template.git gtd-personal
-   cd gtd-personal
-   git remote rename origin template
-   git remote add origin git@github.com:<you>/gtd-personal.git
-   git push -u origin main
-   ```
-
-From now on, plain `git push` and `git pull` go to your private repo.
-Nothing you write is pushed to the public template.
-
-To turn an existing clone of the template into a copy, run the same
-`git remote` commands and the `git push` command from step 2 inside it.
-
-### Get template updates
-
-```bash
-git pull template main
-```
-
-Commit or stash your own changes first. Then `git push` to save the merge in
-your private repo.
-
-### Change the system
-
-Make system changes **in the template**, then pull them into each copy.
-Work in a separate clone of the template, commit and push there, then run
-`git pull template main` in each copy.
-
-If you already changed a system file in a copy, commit only that change on
-its own. Then copy it across with `git cherry-pick <commit>` in a clone of
-the template.
-
-### What belongs where
-
-Merges stay painless if each file has one owner:
-
-| Owned by the template (don't edit in a copy) | Owned by your copy |
-|---|---|
-| `README.md`, `AGENTS.md` | The items in every list file |
-| `projects/_template.md` | `projects/<tag>.md` |
-| `reviews/weekly-review.md` | `reviews/log.md` entries |
-| `reference/README.md` | Everything else in `reference/` |
-| The intro text at the top of each list file | `archive/done.md` entries |
-
-Adding, renaming or removing `## @context` headings and `projects.md`
-sections in your copy is fine. They're yours to fit to your life. If a
-pull ever conflicts, keep your items and take the template's wording.
-
 ## Tips
 
-- Keep this folder in something that syncs (Syncthing, iCloud Drive, Dropbox,
-  OneDrive, Google Drive) so your phone can reach `inbox.md`.
-- Commit and push after each weekly review. You get a full history for free.
 - Start small. Inbox, next actions, projects, waiting for, and the weekly
   review are the whole engine. The other files can stay nearly empty for weeks.
